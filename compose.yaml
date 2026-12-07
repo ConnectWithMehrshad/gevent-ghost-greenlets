@@ -1,0 +1,5 @@
+services:
+  demo:
+    build: .
+    volumes:
+      - ./results:/app/results
